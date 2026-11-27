@@ -1,6 +1,6 @@
 # RAG Engine
 
-基于 Python + FastAPI + ChromaDB 的 RAG 检索引擎，实现文档上传、分块、向量召回、CrossEncoder 重排、Prompt 注入与 SSE 流式回答链路。
+基于 Python + FastAPI + ChromaDB 的 RAG 知识库检索引擎，实现文档上传、分块、向量召回、CrossEncoder 重排、Prompt 注入和 SSE 流式回答链路。
 
 ## 技术栈
 
