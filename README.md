@@ -2,6 +2,11 @@
 
 基于 Python + FastAPI + ChromaDB 的 RAG 知识库检索引擎，实现文档上传、分块、向量召回、CrossEncoder 重排、Prompt 注入和 SSE 流式回答链路。
 
+## 在线演示与检索诊断
+
+- **公开演示站**：[https://nuboai.xyz](https://nuboai.xyz)（50 份中文制度文档，30 题评测集抽取式准确率 83.3%、引用忠实度 91.3% RAGAS faithfulness 口径，超纲拒答）。
+- **自助检索体检**（[免费 3 文件试用](https://nuboai.xyz/start) · [套餐与定制服务](https://nuboai.xyz/pricing)）：上传文档自动分块建库、评估问题召回率并导出诊断报告与测试集 CSV。
+
 ## 技术栈
 
 - Python 3.10+
